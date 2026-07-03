@@ -6,3 +6,4 @@
 .vscode/
 
 .tmp-nvim-state/
+nvim.log
